@@ -1,0 +1,111 @@
+// src/datos/productos.js
+// NOTA: A cada producto se le han añadido los campos `calificacion` y `numResenas`
+// para poder implementar el nuevo sistema de valoraciones.
+
+const productosIniciales = [
+  {
+    id: "1",
+    nombre: "Cadena Rústica 60cm",
+    precio: 5830800,
+    categoria: "Prendas Rústicas",
+    imagen: "https://cristaluxuryjoyeria.com/cdn/shop/files/9A5410B6-27B3-4CB6-AF6A-82AE9608FABC_360x_ec923411-dddc-4185-aa17-c9eb5ec0dfe3.jpg?v=1723817989",
+    descripcion: "Oro 18k Ley 750. 13.56 gramos.",
+    calificacion: 4.8,
+    numResenas: 28,
+  },
+  {
+    id: "2",
+    nombre: "Pulsera Diamantada 3 Carriles",
+    precio: 2915400,
+    categoria: "Prendas Tejidas",
+    imagen: "https://oroantioquia.com/cdn/shop/files/pulseralisa3carriles2-2.jpg?v=1742420059&width=720",
+    descripcion: "Oro 18k Ley 750. 6.78 gramos.",
+    calificacion: 4.5,
+    numResenas: 15,
+  },
+  {
+    id: "3",
+    nombre: "Pulsera Van Cleef",
+    precio: 1483500,
+    categoria: "Pulseras",
+    imagen: "https://www.vancleefarpels.com/content/dam/rcq/vca/kL/lO/hv/YS/RG/-s/VO/ps/1r/Bw/mA/kLlOhvYSRG-sVOps1rBwmA.png",
+    descripcion: "Oro 18k Ley 750. 3.45 gramos.",
+    calificacion: 5.0,
+    numResenas: 42,
+  },
+  {
+    id: "4",
+    nombre: "Topos Corona RX",
+    precio: 915900,
+    categoria: "Topos",
+    imagen: "https://napoleonejoyas.co/cdn/shop/files/photo_5186134557534039996_y_1.jpg?v=1686092117",
+    descripcion: "Oro 18k Ley 750. 2.13 gramos.",
+    calificacion: 4.7,
+    numResenas: 31,
+  },
+  {
+    id: "5",
+    nombre: "Cadena Cubana con Circones",
+    precio: 11038100,
+    categoria: "Cadenas",
+    imagen: "https://napoleonejoyas.co/cdn/shop/files/4942871436704460625.jpg?v=1737642465",
+    descripcion: "Oro 18k Ley 750. 25.67 gramos.",
+    calificacion: 4.9,
+    numResenas: 19,
+  },
+  {
+    id: "6",
+    nombre: "Candongas Bold Mini",
+    precio: 1483500,
+    categoria: "Candongas",
+    imagen: "https://mariatjoyeria.com/cdn/shop/files/Prod_4.jpg?v=1757015709&width=1445",
+    descripcion: "Oro 18k Ley 750. 3.45 gramos.",
+    calificacion: 4.3,
+    numResenas: 25,
+  },
+  {
+    id: "7",
+    nombre: "Dije Gladiador",
+    precio: 528900,
+    categoria: "Dijes",
+    imagen: "https://esmeraldascolombia.com/cdn/shop/products/dije-gladiador-fondo-negro.jpg?v=1667935105&width=1024",
+    descripcion: "Oro 18k Ley 750. 1.23 gramos.",
+    calificacion: 4.6,
+    numResenas: 11,
+  },
+  {
+    id: "8",
+    nombre: "Dije de Letras",
+    precio: 335400,
+    categoria: "Dijes",
+    imagen: "https://decolombiajoyas.com/joyeriaoroplata/wp-content/uploads/2022/11/cover-scaled.jpg",
+    descripcion: "Oro 18k Ley 750. 0.78 gramos.",
+    calificacion: 4.8,
+    numResenas: 53,
+  },
+  
+  {
+    id: "9",
+    nombre: "Pulsera Negra Herraje Virgen Guadalupe",
+    precio: 968000,
+    categoria: "Prendas Tejidas",
+    imagen: "https://napoleonejoyas.co/cdn/shop/files/IMG_1340.jpg?v=1762963928",
+    descripcion: "Oro 18k Ley 750. 1.58 gramos.",
+    calificacion: 4.3,
+    numResenas: 22,
+  },
+
+  {
+    id: "10",
+    nombre: "Pulso Bebé Placa GC",
+    precio: 924160,
+    categoria: "Pulseras",
+    imagen: "https://napoleonejoyas.co/cdn/shop/files/photo_4929343311928036182_y.jpg?v=1762458905",
+    descripcion: "Oro 18k Ley 750. 1.29 gramos.",
+    calificacion: 4.6,
+    numResenas: 22,
+  },
+
+];
+
+export default productosIniciales;
